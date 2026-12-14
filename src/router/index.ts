@@ -5,7 +5,7 @@ const router = createRouter({
   routes: [
     {
       path: '/',
-      component: () => import('../pages/ProductListingPage.vue'),
+      component: () => import('../pages/ProductListingpage.vue'),
     },
   ],
 })

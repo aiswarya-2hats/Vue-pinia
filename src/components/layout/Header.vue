@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { useCartStore } from '../../stores/cartstore.ts'
+import { useCartStore } from '../../stores/cartStore.ts'
 
 const cartStore = useCartStore()
 </script>

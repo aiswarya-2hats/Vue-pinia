@@ -5,11 +5,7 @@ import piniaPluginPersistedstate from 'pinia-plugin-persistedstate'
 import App from './App.vue'
 import router from './router'
 
-import './styles/app.css'
-import './styles/header.css'
-import './styles/productlisting.css'
-import './styles/productcard.css'
-
+import './assets/css/main.css'
 const app = createApp(App)
 const pinia = createPinia()
 

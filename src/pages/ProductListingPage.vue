@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { onMounted } from 'vue'
 import ProductListing from '../components/ProductListing.vue'
-import { useProductStore } from '../stores/productStore'
+import { useProductStore } from '../stores/productStore.ts'
 
 const productStore = useProductStore()
 

@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import type { Product } from '../types/product.ts'
-import { useCartStore } from '../stores/cartstore.ts'
+import { useCartStore } from '../stores/cartStore.ts'
 
 const props = defineProps<{
   product: Product
